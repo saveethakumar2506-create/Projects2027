@@ -1,3 +1,10 @@
 index.html
 style.css
 script.js
+
+
+Projects2027
+│── index.html
+│── style.css
+│── script.js
+│── images/
